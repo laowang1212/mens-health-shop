@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "AI健康顾问",
+  "navigationBarBackgroundColor": "#dc2626",
+  "navigationBarTextStyle": "white",
+  "enablePullDownRefresh": false,
+  "backgroundColor": "#f8fafc",
+  "backgroundTextStyle": "light",
+  "usingComponents": {}
+}

@@ -1,0 +1,20 @@
+{
+  "name": "sales-ai-feishu-mini-app",
+  "version": "1.0.0",
+  "description": "男性健康销售AI飞书小程序",
+  "main": "app.js",
+  "scripts": {
+    "dev": "lark dev",
+    "build": "lark build",
+    "preview": "lark preview"
+  },
+  "dependencies": {
+    "@larksuite/cli": "^1.0.0"
+  },
+  "devDependencies": {
+    "miniprogram-ci": "^1.0.0"
+  },
+  "keywords": ["feishu", "mini-program", "sales-ai", "health"],
+  "author": "男性健康生活馆",
+  "license": "MIT"
+}
