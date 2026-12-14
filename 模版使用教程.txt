@@ -1,0 +1,32 @@
+建议环境nginx+mysql5.7+php7.4
+
+
+admins.php可以在/template/wujiduanju/admin/文件夹里面修改名称
+
+我们建议修改，防止别人使用默认的进你的后台
+
+上传压缩包至template文件夹内
+
+2.解压-解压后得到wujiduanju，在网站后台模板选择wujiduanju保存即可
+
+自定义菜单
+
+短剧主题,/template/wujiduanju/admin/admins.php
+
+注意 主题模板文件夹wujiduanju不要修改名称，否则很多调用无法使用！！！！
+注意 主题模板文件夹wujiduanju不要修改名称，否则很多调用无法使用！！！！
+注意 主题模板文件夹wujiduanju不要修改名称，否则很多调用无法使用！！！！
+
+
+
+主题设置基本在主题设置
+就是设置那个自定菜单中！！！
+
+任何操作之后 都要在后端 右上角清理缓存！
+
+
+采集资源站：
+https://www.wujinzy.com/vodtype/41.html
+https://hongniuziyuan.com/
+
+对接苹果cms即可！

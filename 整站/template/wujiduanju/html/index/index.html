@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="cn">
+<head>
+    {include file="public/include"}
+</head>
+<body>
+    {include file="public/head"}
+    <nav class="index-navs-wrap clearfix">
+        {maccms:foreach name="$shoutu.module.data" id="vo" key="key2"}
+            {if $vo.is}
+            <div class="nav-item">
+                {if condition="$vo.type eq 'web'"} 
+                <a href="{$vo.val}" {if $vo.blank} target="_blank"{/if}>
+				{elseif condition="$vo.type eq 'url'"}
+                <a href="{:mac_url($vo.val)}" {if $vo.blank} target="_blank"{/if}>
+				{else /}
+                <a href="{:mac_url_type(['type_mid'=>$vo.type,'type_id'=>$vo.val])}" {if $vo.blank} target="_blank"{/if}>
+				{/if}
+                    <h3>{$vo.title}</h3>
+                    <p>{$vo.desc}</p>
+                    <span>立即观看</span>
+                </a>
+            </div>
+            {/if}
+        {/maccms:foreach}
+    </nav>
+    <section>
+        {maccms:foreach name="$shoutu.index.data" id="for" key="key2"}
+            {include file="public/vod_for"}
+        {/maccms:foreach}
+    </section>
+    {include file="public/foot"}
+</body>
+
+</html>

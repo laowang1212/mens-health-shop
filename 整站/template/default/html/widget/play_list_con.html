@@ -1,0 +1,18 @@
+{if condition="isset($tplconfig['theme']['ads']['btn']) && $tplconfig['theme']['ads']['btn'] neq 0 && isset($tplconfig['theme']['ads']['play']['btn']) && $tplconfig['theme']['ads']['play']['btn'] eq 1"}
+{include file="ads/ads_playlist"}
+{/if}
+{maccms:vod num="6" type="current" paging="false" order="desc" by="rnd"}
+<div class="play_vlist cblock play_vlist--recommend">
+     <a href="{:mac_url_vod_detail($vo)}" title="{$vo.vod_name}">
+		<div class="play_vlist_thumb lazyload" data-original="{:mac_url_img($vo.vod_pic)}"></div>
+		<div class="play_vlist_text">
+			<p class="play_vlist_title">{$vo.vod_name}</p>
+			{if condition="($vo.vod_class neq '') || ($vo.vod_year neq '') || ($vo.vod_area neq '')"}
+			<p class="play_vlist_meta">
+				{if condition="$vo.vod_class neq ''"}{$vo.vod_class}{/if}{if condition="$vo.vod_class neq '' && $vo.vod_year neq ''"} · {/if}{if condition="$vo.vod_year neq ''"}{$vo.vod_year}{elseif condition="$vo.vod_area neq ''" /}{$vo.vod_area}{/if}
+			</p>
+			{/if}
+		</div>
+	 </a>
+</div>
+{/maccms:vod}
